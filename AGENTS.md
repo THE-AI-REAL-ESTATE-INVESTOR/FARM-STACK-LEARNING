@@ -9,6 +9,9 @@
 - Repo: [THE-AI-REAL-ESTATE-INVESTOR/FARM-STACK-LEARNING](https://github.com/THE-AI-REAL-ESTATE-INVESTOR/FARM-STACK-LEARNING) [git]
 - Hetzner: no container there runs from this repo [compose folders' git remotes, homelab-status, diagram server]
 
+## Working in it
+- Files present: `README.md` [repo files on GitHub]
+
 ## Unknown (no source has it yet)
 - which business it belongs to
 - where it runs, if anywhere (no Hetzner container, no deploy recorded on GitHub, no homepage)
